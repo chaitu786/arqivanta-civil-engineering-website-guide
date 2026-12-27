@@ -1,6 +1,6 @@
 # How to build a scroll-driven 3D building website
 
-A free guide by **ARQIVANTA**. Scrolling turns a floor plan into a finished house, then takes it apart as a BIM model.
+A free guide by **Gharnova Builders**. Scrolling turns a floor plan into a finished house, then takes it apart as a BIM model.
 
 ![The finished house at dusk](images/villa-dusk.webp)
 
@@ -25,4 +25,4 @@ Ready prompts are in [PROMPTS.md](PROMPTS.md).
 
 The house is a concept. Sizes, reinforcement and foundations in it are only for explaining. A qualified civil or structural engineer must design a real building.
 
-Text and pictures © ARQIVANTA. You may follow the method in your own projects.
+Text and pictures © Gharnova Builders. You may follow the method in your own projects.
